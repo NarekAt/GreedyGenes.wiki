@@ -6,4 +6,4 @@ Introduction to greedy approximation technique:
 
 What is an approximation algorithm (examples)?  
 [wiki](https://en.wikipedia.org/wiki/Approximation_algorithm)  
-[paper](http://www.cs.yale.edu/homes/aspnes/pinewiki/ApproximationAlgorithms.html?highlight=%28CategoryAlgorithmNotes%29)  
+[examples](http://www.cs.yale.edu/homes/aspnes/pinewiki/ApproximationAlgorithms.html?highlight=%28CategoryAlgorithmNotes%29)  
