@@ -6,4 +6,7 @@ Welcome to the GreedyPlus wiki!
 
 **What is an approximation algorithm?**  
 [wiki](https://en.wikipedia.org/wiki/Approximation_algorithm)  
-[examples](http://www.cs.yale.edu/homes/aspnes/pinewiki/ApproximationAlgorithms.html?highlight=%28CategoryAlgorithmNotes%29)  
+[examples](http://www.cs.yale.edu/homes/aspnes/pinewiki/ApproximationAlgorithms.html?highlight=%28CategoryAlgorithmNotes%29) 
+
+**Cluster-Cover**  
+[original paper](https://mega.nz/#!9jIjgB5Z!c9KO1GnaLvOKgR_rsPmhFguBZZYEKGbeiXb6Y7pRktU)
