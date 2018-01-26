@@ -10,3 +10,8 @@ Welcome to the GreedyPlus wiki!
 
 **Cluster-Cover**  
 [original paper](https://mega.nz/#!9jIjgB5Z!c9KO1GnaLvOKgR_rsPmhFguBZZYEKGbeiXb6Y7pRktU)
+
+
+***
+Other links  
+[The K-clique Densest Subgraph Problem (Greedy peeling) ](http://people.seas.harvard.edu/~babis/kcliqueDSP.pdf)
