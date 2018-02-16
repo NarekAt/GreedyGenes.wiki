@@ -13,6 +13,8 @@ Welcome to the GreedyPlus wiki!
 **Cluster-Cover**  
 [original paper](https://mega.nz/#!9jIjgB5Z!c9KO1GnaLvOKgR_rsPmhFguBZZYEKGbeiXb6Y7pRktU)
 
+**Greedy Algorithms for test generation**
+[paper1](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.50.3866&rep=rep1&type=pdf)
 
 ***
 Other links  
